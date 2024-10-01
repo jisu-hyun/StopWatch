@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00:00"
+        android:textSize="48sp"
+        android:layout_gravity="center"
+        android:padding="16dp"/>
+
+    <TextView
+        android:id="@+id/tvLapRecords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lap Records"
+        android:textSize="18sp"
+        android:padding="16dp"/>
+
+    <TextView
+        android:id="@+id/tvChannelMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="채널로 동작중"
+        android:textSize="12sp"
+        android:visibility="gone"
+        android:layout_gravity="center" />
+
+
+    <Button
+        android:id="@+id/btnStartReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start"/>
+
+    <Button
+        android:id="@+id/btnLap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lap"/>
+
+</LinearLayout>
